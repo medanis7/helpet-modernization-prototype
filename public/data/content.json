@@ -1,23 +1,86 @@
 {
-  "clientName": "Helpet",
-  "clientType": "Veterinary Care & Pet Health Platform",
-  "clientCity": "United States (Online & Local Veterinary Care)",
+  "clientName": "Helpet Veterinary Center",
+  "tagline": "Advanced Veterinary Medicine. Personalized Care.",
+  "clientType": "Full-service veterinary clinic for dogs and cats",
+  "clientCity": "Miami, FL — Midtown / Wynwood / Downtown",
   "clientUrl": "https://helpet.us/",
-  "contactEmail": "contact@helpet.us",
-  "services": [
-    "Book a Vet Appointment",
-    "Telehealth Consultation",
-    "Core Veterinary Services",
-    "Pet Care Plans"
-  ],
-  "socialUrls": {
-    "GoogleMaps": "search \"Helpet\"",
-    "Instagram": "",
-    "Facebook": ""
+  "bookingUrl": "https://account.greatpetcare.com/?cvetId=C0048483",
+  "phone": "(786) 401-6303",
+  "phoneHref": "tel:+17864016303",
+  "email": "hello@helpet.us",
+  "address": {
+    "street": "222 NE 25th St, Unit 105",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33137"
   },
-  "brandPalette": {
-    "primary": "#1A7A3D",
-    "secondary": "#FFBC00",
-    "accent": "#FFFFFF"
+  "hours": [
+    { "days": "Monday – Friday", "time": "9:00am – 6:00pm" },
+    { "days": "Saturday – Sunday", "time": "Closed" }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/HelpetMiami",
+    "instagram": "https://www.instagram.com/helpetmiami"
+  },
+  "services": [
+    {
+      "title": "Surgery",
+      "description": "Soft-tissue and orthopedic surgery, bite-wound repair, and state-of-the-art laparoscopy for faster recovery.",
+      "icon": "scalpel"
+    },
+    {
+      "title": "Emergency Medicine",
+      "description": "Urgent, specialized care during business hours from veterinarians experienced in emergency medicine.",
+      "icon": "heart"
+    },
+    {
+      "title": "Dentistry",
+      "description": "Comprehensive dental exams, cleanings, intra-oral digital X-rays, and treatments under general anesthesia.",
+      "icon": "tooth"
+    },
+    {
+      "title": "Imaging",
+      "description": "Digital X-rays, board-certified ultrasounds, and CT scans through our Mobile Pet Imaging partners.",
+      "icon": "scan"
+    },
+    {
+      "title": "Preventive & General Medicine",
+      "description": "Physical exams, in-house diagnostics, vaccinations, deworming, and complete parasite prevention.",
+      "icon": "shield"
+    },
+    {
+      "title": "Clinical Laboratory",
+      "description": "Fast in-house blood, urine, fecal and cytology testing, plus trusted specialist laboratory partnerships.",
+      "icon": "flask"
+    }
+  ],
+  "team": [
+    {
+      "name": "Dr. Martin Rivas, DVM",
+      "role": "Owner / Medical Director",
+      "bio": "University of Georgia DVM with special interests in surgery, dentistry and emergency medicine. USDA-accredited and licensed in Florida, Georgia and California."
+    },
+    {
+      "name": "Dr. Adrianna Disla, DVM",
+      "role": "Associate Veterinarian",
+      "bio": "St. Matthew’s University DVM with clinical training at LSU, focused on surgery and emergency medicine with compassionate, timely care."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "The team treated our dog like family. The surgery went smoothly and the follow-up care was exceptional.",
+      "author": "A grateful pet parent"
+    },
+    {
+      "quote": "Modern clinic, clear communication, and genuine compassion. We finally found our forever vet in Miami.",
+      "author": "Helpet client"
+    }
+  ],
+  "images": {
+    "hero": "images/client/client-1.jpg",
+    "about": "images/client/client-2.jpg",
+    "services": "images/client/client-3.jpg",
+    "stockCare": "images/stock/stock-1.jpg",
+    "stockModern": "images/stock/stock-2.jpg"
   }
 }

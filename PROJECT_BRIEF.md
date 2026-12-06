@@ -2,10 +2,10 @@
 REPO_NAME: helpet-modernization-prototype
 CLIENT_NAME: Helpet
 CLIENT_TYPE: Veterinary Care & Pet Health Platform
-CLIENT_CITY: United States (Online & Local Veterinary Care)
+CLIENT_CITY: Miami, FL (Midtown / Wynwood / Downtown)
 CLIENT_URL: https://helpet.us/
 SOCIAL_URLS: Google Maps (search "Helpet"), Instagram/Facebook links found on https://helpet.us/
-CLIENT_EMAIL: contact@helpet.us
+CLIENT_EMAIL: hello@helpet.us
 LANGUAGE: English
 ADMIN_PASSWORD: HelpetAdmin2025!
 

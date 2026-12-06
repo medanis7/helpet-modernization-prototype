@@ -2,29 +2,135 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Helpet - Veterinary Care &amp; Pet Health</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fafafa; color: #333; }
-    header { background: #1A7A3D; color: #fff; padding: 1rem 2rem; text-align: center; }
-    .hero { background: url('images/client/client-1.jpg') no-repeat center center/cover; height: 400px; position: relative; }
-    .container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
-    .btn { display: inline-block; padding: 0.5rem 1rem; background: #FFBC00; color: #333; text-decoration: none; border-radius: 4px; margin-top: 1rem; }
-    .admin-link { position: fixed; top: 1rem; right: 1rem; background: #ff4d4d; color: #fff; padding: 0.5rem; text-decoration: none; border-radius: 4px; font-size: 0.8rem; }
-    .admin-link:hover { background: #e53935; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helpet Veterinary Center — Advanced Veterinary Medicine in Miami</title>
+  <meta name="description" content="Helpet Veterinary Center in Miami offers advanced veterinary medicine, surgery, dentistry, imaging and preventive care for dogs and cats. Book an appointment today.">
+  <meta property="og:title" content="Helpet Veterinary Center — Advanced Veterinary Medicine in Miami">
+  <meta property="og:description" content="Modern veterinary medicine and compassionate, individualized care in Midtown / Wynwood / Downtown Miami.">
+  <meta property="og:image" content="images/client/client-1.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header>
-    <h1>Helpet</h1>
-    <p>Veterinary Care &amp; Pet Health Platform</p>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Helpet home">
+        <span class="brand-mark">H</span>
+        <span>Helpet</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="#contact">Contact</a>
+        <a class="btn btn-primary" id="navBook" href="#">Book Appointment</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
   </header>
-  <div class="hero"></div>
-  <div class="container">
-    <h2>Welcome</h2>
-    <p>We provide modern veterinary care and pet health services tailored for you and your pets.</p>
-    <a href="#services" class="btn">Book a Vet Appointment</a>
-  </div>
-  <a href="admin.html" class="admin-link">Admin</a>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-bg" src="images/client/client-1.jpg" alt="Happy dog at Helpet Veterinary Center">
+      <div class="container hero-content">
+        <span class="eyebrow">Miami · Midtown / Wynwood</span>
+        <h1 id="heroTitle">Advanced Veterinary Medicine. Personalized Care.</h1>
+        <p id="heroText">From everyday wellness to advanced minimally invasive and orthopedic surgery, Helpet brings modern veterinary medicine and compassionate, individualized care together in the heart of Miami.</p>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" id="heroBook" href="#">Book an Appointment</a>
+          <a class="btn btn-outline" id="heroCall" href="tel:+17864016303" style="color:#fff;border-color:rgba(255,255,255,.4)">(786) 401-6303</a>
+        </div>
+        <div class="hero-meta" id="heroMeta"></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Comprehensive care for dogs and cats</h2>
+          <p>Modern diagnostics, advanced surgery and preventive medicine — all under one roof.</p>
+        </div>
+        <div class="grid-3" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container grid-2">
+        <div class="about-media">
+          <img src="images/client/client-2.jpg" alt="Cat and dog cared for by Helpet">
+        </div>
+        <div>
+          <div class="section-head">
+            <h2>Modern medicine, genuine compassion</h2>
+            <p id="aboutText">Helpet Veterinary Center is a full-service animal clinic for dogs and cats in Miami. Our team combines advanced technology with a personalized, compassionate approach so every pet receives the right care at every stage of life.</p>
+          </div>
+          <div class="stat-row" id="statRow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-head">
+          <h2>Meet your veterinary team</h2>
+          <p>Experienced doctors and a caring support team dedicated to your pet’s health.</p>
+        </div>
+        <div class="grid-2" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <h2>What pet parents say</h2>
+          <p>Trusted care, clear communication and genuine compassion.</p>
+        </div>
+        <div class="grid-2" id="testimonialsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>Ready to give your pet exceptional care?</h2>
+            <p>Book online or call our Miami clinic. We’re here Monday through Friday, 9am–6pm.</p>
+          </div>
+          <a class="btn btn-yellow" id="ctaBook" href="#">Book an Appointment</a>
+        </div>
+
+        <div class="contact-grid" style="margin-top:2rem">
+          <div class="contact-card" id="contactCard"></div>
+          <div class="map-card">
+            <iframe title="Helpet Veterinary Center location" src="https://www.google.com/maps?q=25.800623,-80.190749&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Helpet Veterinary Center</div>
+          <div>222 NE 25th St, Unit 105 · Miami, FL 33137</div>
+        </div>
+        <div class="footer-links" id="footerLinks"></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Helpet Veterinary Center. All rights reserved.</span>
+        <span>Advanced Veterinary Medicine. Personalized Care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
