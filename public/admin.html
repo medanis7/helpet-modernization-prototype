@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helpet Admin</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 2rem; background: #fafafa; color: #333; }
+    .wrapper { max-width: 400px; margin: 2rem auto; padding: 2rem; border: 1px solid #ddd; border-radius: 8px; background: #fff; }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label { display: block; margin-bottom: 0.5rem; }
+    .form-group input { width: 100%; padding: 0.5rem; box-sizing: border-box; }
+    .btn { width: 100%; padding: 0.75rem; background: #1A7A3D; color: #fff; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer; }
+    .btn:hover { background: #146a30; }
+    .error { color: #d32f2f; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <h2>Admin Login</h2>
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+      <button type="submit" class="btn">Login</button>
+    </form>
+    <div id="error" class="error" hidden></div>
+  </div>
+
+  <script>
+    // Read admin password from PROJECT_BRIEF.md (embedded for demo)
+    const ADMIN_PASSWORD = 'HelpetAdmin2025!';
+
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const pwd = document.getElementById('password').value;
+      if(pwd === ADMIN_PASSWORD){
+        // Simple success: redirect or show message
+        window.location.href = '/admin/';
+      } else {
+        document.getElementById('error').hidden = false;
+      }
+    });
+  </script>
+</body>
+</html>

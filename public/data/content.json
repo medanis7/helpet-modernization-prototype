@@ -1,0 +1,23 @@
+{
+  "clientName": "Helpet",
+  "clientType": "Veterinary Care & Pet Health Platform",
+  "clientCity": "United States (Online & Local Veterinary Care)",
+  "clientUrl": "https://helpet.us/",
+  "contactEmail": "contact@helpet.us",
+  "services": [
+    "Book a Vet Appointment",
+    "Telehealth Consultation",
+    "Core Veterinary Services",
+    "Pet Care Plans"
+  ],
+  "socialUrls": {
+    "GoogleMaps": "search \"Helpet\"",
+    "Instagram": "",
+    "Facebook": ""
+  },
+  "brandPalette": {
+    "primary": "#1A7A3D",
+    "secondary": "#FFBC00",
+    "accent": "#FFFFFF"
+  }
+}
