@@ -30,7 +30,10 @@ Anis
 
 ## Status
 
-The `GMAIL_DRAFT_WEBHOOK` endpoint returned **403 Forbidden** when called from this environment, so the draft could not be inserted into Gmail automatically. The content above is ready to paste into Gmail.
+The `GMAIL_DRAFT_WEBHOOK` endpoint accepted the request and created the draft successfully.
+
+- **Draft ID:** `r8376878420040388907`
+- **Created:** 2026-12-06 20:59:54
 
 ## One-click Gmail compose
 
